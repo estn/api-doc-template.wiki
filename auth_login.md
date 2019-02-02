@@ -49,4 +49,4 @@
     |   名称       |值类型 | 是否为空 | 描述 |
     | ------    |------| ---       |------       |
     | token   |String|   | token值 |
-    | user    |[User](https://www.baidu.com)  |   | 用户对象 |
+    | user    |[User](https://github.com/estn/api-doc-template/wiki/user)  |   | 用户对象 |
