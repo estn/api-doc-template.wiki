@@ -33,10 +33,9 @@
 | idCard |String|  |用户身份证 |
 | idCardUrl |String|  |身份证照片 |
 
----
+-----
 
 ##### Status
-
 |   名称       |值类型 | 
 | ------    |------|
 | AUDIT_ING       |审核中   |  
