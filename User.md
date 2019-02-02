@@ -27,14 +27,14 @@
 | siteId |Long | | 关联网点ID |
 | username  |String |   | 用户名 |
 | registerTime     |Date| Y |注册时间 |
-| status     |[Enum\<Status\>](#Status)|  |用户状态|
+| status     |[Enum\<Status\>](#UserRole)|  |用户状态|
 | userRole |[Enum\<UserRole\>](#UserRole)|  |用户角色 |
 | name |String|  |用户姓名 |
 | idCard |String|  |用户身份证 |
 | idCardUrl |String|  |身份证照片 |
 
 
-##### Status
+##### UserRole
 
 |   名称       |值类型 | 
 | ------    |------|
