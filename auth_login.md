@@ -49,18 +49,4 @@
     |   名称       |值类型 | 是否为空 | 描述 |
     | ------    |------| ---       |------       |
     | token   |String|   | token值 |
-    | user    |User  |   | 用户对象 |
-
-User 对象
-
-    |   名称       |值类型 | 是否为空 | 描述 |
-    | ------    |------| -----   |------       |
-    | id        |Long   |   | 用户ID   |
-    | siteId |Long | | 关联网点ID |
-    | username  |String |   | 用户名 |
-    | registerTime     |Date| Y |注册时间 |
-    | status     |String|  |用户状态[AUDIT_ING-审核中、AUDIT_PASSED-已审核] |
-    | userRole |String|  |用户角色[ROLE_AUDIT-审核人员、ROLE_USER-普通用户] |
-    | name |String|  |用户姓名 |
-    | idCard |String|  |用户身份证 |
-    | idCardUrl |String|  |身份证照片 |
+    | user    |[User](https://www.baidu.com)  |   | 用户对象 |
