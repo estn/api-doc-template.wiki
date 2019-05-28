@@ -22,29 +22,29 @@
     | deviceId     |Long  | Y | 设备ID |
 
 
- * **响应示例**
+* **响应示例**
 
     ```json
-      {
-        "code" : "ACK.0001",
-        "data" : {
-          "token" : "cd724ff752124758956825a75236bf08",
-          "user" : {
-            "id" : 4,
-            "siteId" : 39,
-            "username" : "18010558722",
-            "registerTime" : "2018-08-20 22:35:15",
-            "status" : "AUDIT_PASSED",
-            "userRole" : "ROLE_AUDIT",
-            "name" : "",
-            "idCard" : "",
-            "idCardUrl" : "http://localhost:8080/file/vehicle-sample/"
-          }
+    {
+        "code": "ACK.0001",
+        "data": {
+            "token": "cd724ff752124758956825a75236bf08",
+            "user": {
+                "id": 4,
+                "siteId": 39,
+                "username": "18010558722",
+                "registerTime": "2018-08-20 22:35:15",
+                "status": "AUDIT_PASSED",
+                "userRole": "ROLE_AUDIT",
+                "name": "",
+                "idCard": "",
+                "idCardUrl": "http://localhost:8080/file/vehicle-sample/"
+            }
         }
-      }
+    }
     ```
 
- * **响应参数**     
+* **响应参数**     
 
     |   名称       |值类型 | 是否为空 | 描述 |
     | ------    |------| ---       |------       |
